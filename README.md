@@ -37,7 +37,7 @@ Logout menghapus token di browser. Mengganti `ADMIN_PASSWORD` (atau `SESSION_SEC
 app.js           aplikasi Express: API skor + login admin
 server.js        menjalankan app.js di komputer / server biasa
 api/index.js     pintu masuk fungsi serverless Vercel
-vercel.json      /admin tanpa .html, dan arahkan /api/* ke fungsi
+vercel.json      arahkan /api/* ke fungsi
 public/          frontend (index.html, script.js, data.js, style.css, admin.*)
 ```
 
