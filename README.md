@@ -50,7 +50,3 @@ public/          frontend (index.html, script.js, data.js, style.css, admin.*)
 | POST | `/api/admin/login` | Login admin, mengembalikan token |
 | GET | `/api/admin/skor` | Admin, semua skor |
 | POST | `/api/admin/logout` | Admin |
-
-## Deploy ke server biasa (Railway, Render, Fly.io)
-
-Pasang penyimpanan permanen (volume) lalu arahkan `DB_PATH` ke sana, misalnya `DB_PATH=/data/skor.db`.
